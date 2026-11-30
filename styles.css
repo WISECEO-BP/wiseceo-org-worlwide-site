@@ -719,3 +719,4 @@ html.hc .consent-bar,html.hc .consent-panel{border:2px solid #000!important}
 .eo-link:hover{text-decoration:underline}
 @media (max-width:420px){.eo-hero{padding:24px 18px}.eo-hero .eo-num{font-size:1.6rem}.eo-pillar{flex-direction:column}}
 html.hc .eo-hero{background:#000;border:2px solid #fff}html.hc .eo-stat,html.hc .eo-pillar{border:2px solid #fff}html.hc .eo-hero .eo-num{color:#fff}
+.honors-grid.honors-grid-1{grid-template-columns:1fr}

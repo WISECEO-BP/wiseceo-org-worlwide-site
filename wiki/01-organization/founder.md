@@ -33,13 +33,7 @@ She develops multilingual data platforms, AI-powered learning tools and automate
 
 ## Recognition and affiliations
 
-She is listed in Marquis Who's Who in America, has been inducted into four national honor societies, and holds the Certified Scrum Master (CSM) credential.
-
-- TESOL International Association
-- Ohio TESOL
-- National Council of Teachers of English (NCTE)
-- PDK International
-- CFT-AFT
+She is listed in Marquis Who's Who in America and has been inducted into four national honor societies.
 
 Source: [Tiffany Davidson, Founder](https://www.wiseceo.org/tiffanydavidson.html)
 
