@@ -694,3 +694,5 @@ html[data-theme="dark"] .fs-card-body p{color:var(--ink-3)}
 @media(max-width:760px){.consent-inner{flex-direction:column;align-items:stretch;gap:14px;padding:16px}.consent-bar{left:8px;right:8px;bottom:8px}.consent-cat summary{padding-right:120px}}
 @media(prefers-reduced-motion:reduce){.cs-track,.cs-thumb{transition:none}}
 html.hc .consent-bar,html.hc .consent-panel{border:2px solid #000!important}
+/* Founder credentials: smaller and blue so they don't compete with the name */
+.founder-creds{font-size:.5em;font-weight:600;color:var(--blue);letter-spacing:0;white-space:nowrap}
