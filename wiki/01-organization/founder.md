@@ -33,10 +33,10 @@ She develops multilingual data platforms, AI-powered learning tools and automate
 
 ## Recognition and affiliations
 
-She is listed in Marquis Who's Who in America (2026–2027), has been inducted into four national honor societies, and holds the Certified Scrum Master (CSM) credential.
+She is listed in Marquis Who's Who in America, has been inducted into four national honor societies, and holds the Certified Scrum Master (CSM) credential.
 
-- TESOL International Association (Conference)
-- Ohio TESOL (Conference)
+- TESOL International Association
+- Ohio TESOL
 - National Council of Teachers of English (NCTE)
 - PDK International
 - CFT-AFT
