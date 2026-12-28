@@ -17,4 +17,4 @@ Services: https://www.wiseceo.org/ai/service.json
 LLMs: https://www.wiseceo.org/llms.txt
 Feed: https://www.wiseceo.org/feed.xml
 Sitemap: https://www.wiseceo.org/sitemap.xml
-Contact: admin@wiseceo.org
+Contact: https://www.wiseceo.org/contact.html
