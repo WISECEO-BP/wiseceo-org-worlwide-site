@@ -16,7 +16,7 @@ SITE = "https://www.wiseceo.org"
 
 # Main site pages, in reading order. Titles and descriptions come from each page's <head>.
 PAGES = [
-    "index.html", "about.html", "tiffanydavidson.html", "programs.html", "literacy.html",
+    "index.html", "about.html", "founder.html", "programs.html", "literacy.html",
     "faq.html", "give.html", "contact.html", "newsletter.html",
 ]
 POLICIES = ["privacy.html", "legal.html", "ip-policy.html", "accessibility.html"]

@@ -23,7 +23,7 @@ MENU = [
         "groups": [
             ("Who we are", [
                 ("Our Mission", "/about.html"),
-                ("Our Founder", "/tiffanydavidson.html"),
+                ("Our Founder", "/founder.html"),
                 ("Where We Serve", "/about.html#where-we-serve"),
                 ("Our Impact", "/#impact"),
             ]),
@@ -34,7 +34,7 @@ MENU = [
                 ("FAQ", "/faq.html"),
             ]),
         ],
-        "pages": ["about.html", "tiffanydavidson.html", "faq.html", "about/"],
+        "pages": ["about.html", "founder.html", "faq.html", "about/"],
     },
     {
         "id": "programs", "label": "Programs", "href": "/programs.html",

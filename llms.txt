@@ -8,7 +8,7 @@ The wiki pages below are short, sourced Markdown files intended for quoting; htt
 
 - [W.I.S.E.C.E.O. – Worldwide Institute for Success and Excellence](https://www.wiseceo.org/): W.I.S.E.C.E.O. is a 501(c)(3) nonprofit creating equity and opportunity through digital literacy, workforce development, and economic mobility for underserved communities.
 - [About](https://www.wiseceo.org/about.html): Headquartered in West Chester, Ohio, with chapters in Kentucky, Florida, and Mississippi. The story and mission of W.I.S.E.C.E.O., a 501(c)(3) nonprofit dismantling barriers to technology, education, and economic opportunity.
-- [Tiffany Davidson, Founder](https://www.wiseceo.org/tiffanydavidson.html): Tiffany Davidson, M.Ed. LSLS, M.Ed. C&I — educator, technologist, literacy advocate, and language-acquisition specialist who founded W.I.S.E.C.E.O.
+- [Tiffany Davidson, Founder](https://www.wiseceo.org/founder.html): Tiffany Davidson, M.Ed. LSLS, M.Ed. C&I — educator, technologist, literacy advocate, and language-acquisition specialist who founded W.I.S.E.C.E.O.
 - [Programs](https://www.wiseceo.org/programs.html): Digital literacy, workforce development, entrepreneurship, youth leadership, education access, and community resilience programs.
 - [Literacy & Language Access](https://www.wiseceo.org/literacy.html): W.I.S.E.C.E.O. brings research-based literacy and language instruction to English learners, first-generation learners, families, and educators — the foundation of economic mobility.
 - [FAQ](https://www.wiseceo.org/faq.html): Answers to common questions about W.I.S.E.C.E.O.: who we are, who leads us, and the digital literacy, workforce and economic mobility work we do.

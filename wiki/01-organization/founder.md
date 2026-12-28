@@ -35,6 +35,6 @@ She develops multilingual data platforms, AI-powered learning tools and automate
 
 She is listed in Marquis Who's Who in America and has been inducted into four national honor societies.
 
-Source: [Tiffany Davidson, Founder](https://www.wiseceo.org/tiffanydavidson.html)
+Source: [Tiffany Davidson, Founder](https://www.wiseceo.org/founder.html)
 
 Related: [Organizational overview](index.md) · [Digital literacy programs](../02-initiatives/digital-literacy.md)
