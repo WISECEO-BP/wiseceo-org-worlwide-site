@@ -720,3 +720,11 @@ html.hc .consent-bar,html.hc .consent-panel{border:2px solid #000!important}
 @media (max-width:420px){.eo-hero{padding:24px 18px}.eo-hero .eo-num{font-size:1.6rem}.eo-pillar{flex-direction:column}}
 html.hc .eo-hero{background:#000;border:2px solid #fff}html.hc .eo-stat,html.hc .eo-pillar{border:2px solid #fff}html.hc .eo-hero .eo-num{color:#fff}
 .honors-grid.honors-grid-1{grid-template-columns:1fr}
+/* Menu colors (owner's palette): light defaults, dark overrides follow the site's theme switch */
+:root{--menu-bg:#ffffff;--menu-text:#1a1a1a;--menu-text-hover:#000000;--menu-border:#e5e7eb}
+html[data-theme="dark"]{--menu-bg:#121212;--menu-text:#f3f4f6;--menu-text-hover:#ffffff;--menu-border:#2e2e2e}
+.mega-panel,.mobile-menu{background-color:var(--menu-bg);border-color:var(--menu-border)}
+.mega-btn,.mega-link,.drop-list a,.mm-links a,.mm-group summary{color:var(--menu-text)!important;opacity:1!important}
+.mm-links a,.mm-group summary,.mm-sub{border-bottom-color:var(--menu-border)}
+.mega-btn:hover,.mega-link:hover,.drop-list a:hover,.drop-list a:focus-visible,.mm-links a:hover,.mm-group summary:hover{color:var(--menu-text-hover)!important}
+.mega-btn.active,.mega-link.active,.mega-btn[aria-expanded="true"],.drop-list a[aria-current="page"],.mm-links a[aria-current="page"]{color:var(--blue)!important}
