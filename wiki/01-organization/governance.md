@@ -18,7 +18,7 @@ These are the organization's official identifiers:
 | Tax status | 501(c)(3) nonprofit organization |
 | EIN | 41-3404888 |
 | Trademark | WISECEO®, U.S. Reg. No. 6,954,676, registered January 17, 2023 |
-| Mailing address | 7240 Towne Centre Blvd, Suite 78, West Chester, OH 45069 |
+| Mailing address | PO Box 498142, Cincinnati, OH 45249 |
 | Official website | https://www.wiseceo.org |
 | Official email | admin@wiseceo.org |
 | Official YouTube | youtube.com/@thewiseceo |

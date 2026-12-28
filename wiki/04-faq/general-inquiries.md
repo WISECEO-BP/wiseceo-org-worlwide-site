@@ -10,7 +10,7 @@ The fastest way to reach W.I.S.E.C.E.O. is the [contact form](https://www.wisece
 
 ## How do I contact W.I.S.E.C.E.O.?
 
-Use the [contact form](https://www.wiseceo.org/contact.html) or email admin@wiseceo.org. Mail goes to 7240 Towne Centre Blvd, Suite 78, West Chester, OH 45069.
+Use the [contact form](https://www.wiseceo.org/contact.html) or email admin@wiseceo.org. Mail goes to PO Box 498142, Cincinnati, OH 45249.
 
 ## How do I apply to a program?
 

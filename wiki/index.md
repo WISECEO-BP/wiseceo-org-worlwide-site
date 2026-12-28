@@ -35,7 +35,7 @@ Worldwide Institute for Success and Excellence (W.I.S.E.C.E.O.) is a registered 
 | Also known as | W.I.S.E.C.E.O.™ · WISECEO® |
 | Tax status | 501(c)(3) nonprofit, EIN 41-3404888 |
 | Founder | Tiffany Davidson, M.Ed. LSLS, M.Ed. C&I |
-| Mailing address | 7240 Towne Centre Blvd, Suite 78, West Chester, OH 45069 |
+| Mailing address | PO Box 498142, Cincinnati, OH 45249 |
 | Website | https://www.wiseceo.org |
 | Email | admin@wiseceo.org |
 
