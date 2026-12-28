@@ -18,6 +18,7 @@ Static HTML site plus Node serverless functions in `/api`, deployed by Vercel fr
 - After changing page text, run `python3 scripts/build-search-index.py`.
 - The main menu (desktop dropdowns and mobile accordion) is generated: edit `MENU` in `scripts/build-nav.py`, then run `python3 scripts/build-nav.py && python3 scripts/build-search-index.py`. Don't hand-edit the menu in pages.
 - Don't change article header images unless the owner asks.
+- Don't add rows of link buttons at the bottom of pages (such as "Meet our founder" or "About W.I.S.E.C.E.O."); the footer already links to those pages.
 - Dark mode: `html[data-theme="dark"]` swaps the color variables in `styles.css` (saved as localStorage `theme`, shared with the wiki). Use `var(--…)` colors in new CSS, not hard-coded hex, so new sections work in both modes.
 - Voice: headlines and calls to action center the people W.I.S.E.C.E.O. serves (learners, families, communities), not the organization. Write "Every learner deserves an open door," not "Help us open more doors."
 - When the owner asks to remove something, remove it; don't put replacement wording in its place. Keep it simple.
