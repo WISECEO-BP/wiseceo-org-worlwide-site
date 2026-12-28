@@ -30,7 +30,7 @@ ROOT = Path(__file__).resolve().parent.parent
 WIKI = ROOT / "wiki"
 SITE = "https://www.wiseceo.org"
 ORG_ID = SITE + "/#organization"
-FOUNDER_ID = SITE + "/tiffanydavidson#person"
+FOUNDER_ID = SITE + "/founder.html#person"
 # Languages the site's translator offers (same list as the site header), split around the logo.
 LANGUAGES = [
     ("en", "English", "English"), ("es", "Español", "Spanish"), ("fr", "Français", "French"),
@@ -296,7 +296,7 @@ def build_page(md_path, published):
         "isPartOf": {"@id": SITE + "/#website"},
         "about": {"@id": ORG_ID},
         "author": {"@type": "Person", "@id": FOUNDER_ID, "name": "Tiffany Davidson",
-                   "honorificSuffix": "M.Ed. LSLS, M.Ed. C&I", "url": SITE + "/tiffanydavidson"},
+                   "honorificSuffix": "M.Ed. LSLS, M.Ed. C&I", "url": SITE + "/founder.html"},
         "publisher": {"@type": "NGO", "@id": ORG_ID, "name": "Worldwide Institute for Success and Excellence",
                       "logo": SITE + "/logo.webp"},
     }

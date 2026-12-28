@@ -1,6 +1,11 @@
 {
   "redirects": [
     {
+      "source": "/tiffanydavidson(.html)?",
+      "destination": "/founder.html",
+      "permanent": true
+    },
+    {
       "source": "/listen/2026-election(.html)?",
       "destination": "/newsletter.html",
       "permanent": true
