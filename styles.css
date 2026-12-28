@@ -565,7 +565,7 @@ html.hc .apply-form .check{background:#000;color:#fff;border-color:#fff}
 .mega-item:nth-last-child(2) .mega-panel{left:auto;right:0}
 .mega-panel[hidden]{display:none}
 .drop-list{list-style:none;margin:0;padding:0}
-.drop-list a{display:block;padding:11px 32px;white-space:nowrap;font-size:1.02rem!important;font-weight:400;color:#4a4a4f!important;opacity:1!important}
+.drop-list a{display:block;padding:11px 32px;white-space:nowrap;font-size:1.02rem!important;font-weight:400;color:var(--ink-2,#4a4a4f)!important;opacity:1!important}
 .drop-list a:hover,.drop-list a:focus-visible{color:var(--blue)!important;background:var(--off-white)}
 .drop-list a[aria-current="page"]{color:var(--blue)!important;font-weight:600}
 @media(max-width:960px){.mega-nav{display:none}}
