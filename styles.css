@@ -728,4 +728,7 @@ html[data-theme="dark"]{--menu-bg:#121212;--menu-text:#f3f4f6;--menu-text-hover:
 .mm-links a,.mm-group summary,.mm-sub{border-bottom-color:var(--menu-border)}
 .mega-btn:hover,.mega-link:hover,.drop-list a:hover,.drop-list a:focus-visible,.mm-links a:hover,.mm-group summary:hover{color:var(--menu-text-hover)!important}
 .mega-btn.active,.mega-link.active,.mega-btn[aria-expanded="true"],.drop-list a[aria-current="page"],.mm-links a[aria-current="page"]{color:var(--blue)!important}
-.drop-list a{font-size:15px!important}
+/* Dropdown links (owner's spec): 15px as rem, medium weight, blue on hover */
+.mega-panel{background-color:var(--menu-bg);border:1px solid var(--menu-border)}
+.drop-list a{font-family:inherit;font-size:.9375rem!important;font-weight:500;color:var(--menu-text)!important;opacity:1!important;text-decoration:none}
+.drop-list a:hover,.drop-list a:focus-visible{color:var(--blue)!important}
