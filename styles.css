@@ -738,3 +738,9 @@ html[data-theme="dark"]{--wise-bg:#121212;--wise-surface:#1A1A1A;--wise-text:#F3
 /* Menu uses the brand palette */
 :root,html[data-theme="dark"]{--menu-bg:var(--wise-surface);--menu-text:var(--wise-text);--menu-border:var(--wise-border)}
 .drop-list a:hover,.drop-list a:focus-visible{color:var(--wise-blue)!important}
+/* Footer brand block (owner's spec) */
+.site-footer .footer-brand .footer-logo{display:inline-flex;align-items:center;gap:.625rem;font-size:1.25rem;font-weight:700;color:var(--wise-blue);text-decoration:none;margin-bottom:0}
+.site-footer .footer-brand .footer-logo span{color:var(--wise-blue)}
+.site-footer .footer-brand .footer-logo-img{margin-right:0}
+.site-footer .footer-brand p{font-size:.9375rem;line-height:1.6;max-width:34ch;color:var(--wise-text-muted);margin:.75rem 0 1.25rem}
+.site-footer .footer-brand .social-links{display:flex;flex-wrap:wrap;gap:.625rem}
