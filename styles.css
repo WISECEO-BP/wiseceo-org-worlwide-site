@@ -732,3 +732,9 @@ html[data-theme="dark"]{--menu-bg:#121212;--menu-text:#f3f4f6;--menu-text-hover:
 .mega-panel{background-color:var(--menu-bg);border:1px solid var(--menu-border)}
 .drop-list a{font-family:inherit;font-size:.9375rem!important;font-weight:500;color:var(--menu-text)!important;opacity:1!important;text-decoration:none}
 .drop-list a:hover,.drop-list a:focus-visible{color:var(--blue)!important}
+/* W.I.S.E.C.E.O. brand palette (owner's values). Dark values follow the site's dark-mode switch. */
+:root{--wise-blue:#2161D1;--wise-green:#1D9A3B;--wise-green-accent:#00C853;--wise-bg:#FAF9F8;--wise-surface:#FFFFFF;--wise-text:#1D1D1F;--wise-text-muted:#6E6E73;--wise-border:#E5E7EB}
+html[data-theme="dark"]{--wise-bg:#121212;--wise-surface:#1A1A1A;--wise-text:#F3F4F6;--wise-text-muted:#D1D5DB;--wise-border:#2E2E2E}
+/* Menu uses the brand palette */
+:root,html[data-theme="dark"]{--menu-bg:var(--wise-surface);--menu-text:var(--wise-text);--menu-border:var(--wise-border)}
+.drop-list a:hover,.drop-list a:focus-visible{color:var(--wise-blue)!important}
