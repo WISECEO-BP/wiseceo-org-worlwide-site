@@ -20,7 +20,7 @@ These are the organization's official identifiers:
 | Trademark | WISECEO®, U.S. Reg. No. 6,954,676, registered January 17, 2023 |
 | Mailing address | PO Box 498142, Cincinnati, OH 45249 |
 | Official website | https://www.wiseceo.org |
-| Official email | admin@wiseceo.org |
+| Contact | [Contact form](https://www.wiseceo.org/contact.html) |
 | Official YouTube | youtube.com/@thewiseceo |
 
 You can verify tax-exempt status with the [IRS Tax Exempt Organization Search](https://apps.irs.gov/app/eos/).
@@ -37,7 +37,7 @@ The full terms are in the [Legal & IP disclaimer](https://www.wiseceo.org/legal.
 
 ## Board and bylaws
 
-The board roster and bylaws are not yet published on this wiki. For governance questions, email admin@wiseceo.org.
+The board roster and bylaws are not yet published on this wiki. For governance questions, use the [contact form](https://www.wiseceo.org/contact.html).
 
 Sources: [About: Organization Information](https://www.wiseceo.org/about.html#organization) · [Legal disclaimer](https://www.wiseceo.org/legal.html)
 

@@ -22,10 +22,14 @@ function busy(f,on){var b=f.querySelector('[type=submit]');if(b){b.disabled=on;b
 var cf=document.getElementById('contactForm');
 if(cf){
   var subject='Website inquiry — W.I.S.E.C.E.O.';
-  var mailFallback=function(d){
-    var body=['name','email','interest','message'].filter(function(k){return d[k];})
-      .map(function(k){return k.charAt(0).toUpperCase()+k.slice(1)+': '+d[k];}).join('\n\n');
-    window.location.href='mailto:admin@wiseceo.org?subject='+encodeURIComponent(subject)+'&body='+encodeURIComponent(body);
+  var backupSend=function(d,st){
+    postJSON('https://api.web3forms.com/submit',{access_key:WEB3FORMS_KEY,subject:subject,
+      from_name:'wiseceo.org contact form',name:d.name,email:d.email,replyto:d.email,
+      interest:d.interest||'',language:d.language,message:d.message})
+      .then(function(w){return w;},function(){return {};}).then(function(w){
+        if(w&&w.success){setStatus(st,'ok','Thank you! Your message has been received — we’ll be in touch soon.');cf.reset();allowTypo=false;}
+        else{setStatus(st,'err','We couldn’t send your message just now. Please try again in a few minutes.');}
+      });
   };
   var cfEmail=cf.querySelector('[name=email]'),allowTypo=false;
   cfEmail.addEventListener('input',function(){allowTypo=false;});
@@ -54,7 +58,7 @@ if(cf){
     setStatus(st,'info','Sending…');busy(cf,true);
     // The server checks the email is real, then saves the message as "Awaiting confirmation".
     // Airtable emails the sender a confirm link; our team is alerted only once they confirm.
-    // If the server can't be reached, the visitor's own email app opens instead.
+    // If the server can't be reached, the backup form service delivers the message instead.
     postJSON('/api/contact',d).then(function(r){return r;},function(){return {};}).then(function(r){
       busy(cf,false);
       if(r.status===400&&r.error==='email'){emailProblem(st,r);return;}
@@ -68,7 +72,7 @@ if(cf){
           interest:d.interest||'',language:d.language,message:d.message}).catch(function(){});
         setStatus(st,'ok','Thank you! Your message has been received — we’ll be in touch soon.');cf.reset();allowTypo=false;
       }else{
-        setStatus(st,'info','Opening your email app so your message reaches us…');mailFallback(d);
+        setStatus(st,'info','Sending…');backupSend(d,st);
       }
     });
   });
@@ -110,7 +114,7 @@ if(af){
         setStatus(st,'ok','Thank you! Your application for '+label+' has been received. Our team will contact you at '+d.email.replace(/[<>&"]/g,'')+' with next steps.');
         af.reset();lang.value=d.language;syncGuardian();
       }else{
-        setStatus(st,'err','We couldn’t send your application just now. Please try again, or email us at <a href="mailto:admin@wiseceo.org">admin@wiseceo.org</a>.');
+        setStatus(st,'err','We couldn’t send your application just now. Please try again in a few minutes, or <a href="/contact.html">contact us</a>.');
       }
     });
   });

@@ -6,11 +6,11 @@ tags: [faq, contact, partnerships]
 
 # General Inquiries & Partnerships
 
-The fastest way to reach W.I.S.E.C.E.O. is the [contact form](https://www.wiseceo.org/contact.html) or admin@wiseceo.org. This page answers the most common "how do I…" questions.
+The fastest way to reach W.I.S.E.C.E.O. is the [contact form](https://www.wiseceo.org/contact.html). This page answers the most common "how do I…" questions.
 
 ## How do I contact W.I.S.E.C.E.O.?
 
-Use the [contact form](https://www.wiseceo.org/contact.html) or email admin@wiseceo.org. Mail goes to PO Box 498142, Cincinnati, OH 45249.
+Use the [contact form](https://www.wiseceo.org/contact.html). Mail goes to PO Box 498142, Cincinnati, OH 45249.
 
 ## How do I apply to a program?
 

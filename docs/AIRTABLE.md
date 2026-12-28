@@ -135,7 +135,7 @@ the **Confirm Link** field exists.
 3. **Automation 2: "New confirmed message → team"**
    - Trigger: *When a record matches conditions*, table **Website Messages**:
      `Status` is `New`.
-   - Action: *Send email* to `admin@wiseceo.org` (or a team list) with
+   - Action: *Send email* to the team inbox with
      Name, Email, Interest, Language and Message. Set **Reply-to** to the record's Email.
 4. Turn both automations **on**, then send yourself a test message from `/contact.html`.
 
